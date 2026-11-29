@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Newsman Daily Digest</title>
+    <link>https://ajax-lab.github.io/digest-feed-343b6a52/</link>
+    <description>A private daily bulletin and deep-dive from Newsman.</description>
+    <language>en-gb</language>
+    <lastBuildDate>Sun, 29 Nov 2026 11:27:00 +0000</lastBuildDate>
+    <atom:link href="https://ajax-lab.github.io/digest-feed-343b6a52/feed.xml" rel="self" type="application/rss+xml"/>
+    <itunes:author>Newsman</itunes:author>
+    <itunes:summary>A private daily bulletin and deep-dive from Newsman.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="News"/>
+    <itunes:block>Yes</itunes:block>
+    <itunes:image href="https://ajax-lab.github.io/digest-feed-343b6a52/cover.jpg"/>
+    <image>
+      <url>https://ajax-lab.github.io/digest-feed-343b6a52/cover.jpg</url>
+      <title>Newsman Daily Digest</title>
+      <link>https://ajax-lab.github.io/digest-feed-343b6a52/</link>
+    </image>
+    <item>
+      <title>Deep-dive: Classical Greece (re-recorded)</title>
+      <description>Classical Greece: farmers, phalanxes and the polis.</description>
+      <itunes:title>Deep-dive: Classical Greece (re-recorded)</itunes:title>
+      <itunes:summary>Classical Greece: farmers, phalanxes and the polis.</itunes:summary>
+      <pubDate>Sun, 29 Nov 2026 11:27:00 +0000</pubDate>
+      <guid isPermaLink="false">newsman-407d745dd0db57a4</guid>
+      <enclosure url="https://ajax-lab.github.io/digest-feed-343b6a52/episodes/2026-11-29-deep-dive-classical-greece-re-recorded.mp3" length="6580892" type="audio/mpeg"/>
+      <itunes:duration>18:17</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
