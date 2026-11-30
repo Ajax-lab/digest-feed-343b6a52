@@ -7,7 +7,7 @@
     <link>https://ajax-lab.github.io/digest-feed-343b6a52/</link>
     <description>A private daily bulletin and deep-dive from Newsman.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 29 Nov 2026 11:27:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:30:00 +0000</lastBuildDate>
     <atom:link href="https://ajax-lab.github.io/digest-feed-343b6a52/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Newsman</itunes:author>
     <itunes:summary>A private daily bulletin and deep-dive from Newsman.</itunes:summary>
@@ -20,6 +20,17 @@
       <title>Newsman Daily Digest</title>
       <link>https://ajax-lab.github.io/digest-feed-343b6a52/</link>
     </image>
+    <item>
+      <title>Daily digest 30 November 2026: France: from Gaul to the Fifth Republic</title>
+      <description>News bulletin for 29–30 November, then a deep-dive on France from Roman Gaul to the Fifth Republic.</description>
+      <itunes:title>Daily digest 30 November 2026: France: from Gaul to the Fifth Republic</itunes:title>
+      <itunes:summary>News bulletin for 29–30 November, then a deep-dive on France from Roman Gaul to the Fifth Republic.</itunes:summary>
+      <pubDate>Mon, 30 Nov 2026 07:30:00 +0000</pubDate>
+      <guid isPermaLink="false">newsman-851e0754074e64de</guid>
+      <enclosure url="https://ajax-lab.github.io/digest-feed-343b6a52/episodes/2026-11-30-daily-digest-30-november-2026-france-from-gaul-to-the-fifth-republic.mp3" length="7121036" type="audio/mpeg"/>
+      <itunes:duration>19:47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Deep-dive: Classical Greece (re-recorded)</title>
       <description>Classical Greece: farmers, phalanxes and the polis.</description>
