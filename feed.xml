@@ -7,7 +7,7 @@
     <link>https://ajax-lab.github.io/digest-feed-343b6a52/</link>
     <description>A private daily bulletin and deep-dive from Newsman.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 30 Nov 2026 07:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 07:20:00 +0000</lastBuildDate>
     <atom:link href="https://ajax-lab.github.io/digest-feed-343b6a52/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Newsman</itunes:author>
     <itunes:summary>A private daily bulletin and deep-dive from Newsman.</itunes:summary>
@@ -20,6 +20,17 @@
       <title>Newsman Daily Digest</title>
       <link>https://ajax-lab.github.io/digest-feed-343b6a52/</link>
     </image>
+    <item>
+      <title>Daily digest 1 December 2026: The history of military strategy</title>
+      <description>Bulletin for 30 Nov–1 Dec, then a deep-dive on military strategy from Sun Tzu to the drone age.</description>
+      <itunes:title>Daily digest 1 December 2026: The history of military strategy</itunes:title>
+      <itunes:summary>Bulletin for 30 Nov–1 Dec, then a deep-dive on military strategy from Sun Tzu to the drone age.</itunes:summary>
+      <pubDate>Tue, 01 Dec 2026 07:20:00 +0000</pubDate>
+      <guid isPermaLink="false">newsman-13e11596a838546d</guid>
+      <enclosure url="https://ajax-lab.github.io/digest-feed-343b6a52/episodes/2026-12-01-daily-digest-1-december-2026-the-history-of-military-strategy.mp3" length="9020108" type="audio/mpeg"/>
+      <itunes:duration>25:03</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Daily digest 30 November 2026: France: from Gaul to the Fifth Republic</title>
       <description>News bulletin for 29–30 November, then a deep-dive on France from Roman Gaul to the Fifth Republic.</description>
