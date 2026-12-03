@@ -7,7 +7,7 @@
     <link>https://ajax-lab.github.io/digest-feed-343b6a52/</link>
     <description>A private daily bulletin and deep-dive from Newsman.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 02 Dec 2026 07:25:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 07:20:00 +0000</lastBuildDate>
     <atom:link href="https://ajax-lab.github.io/digest-feed-343b6a52/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Newsman</itunes:author>
     <itunes:summary>A private daily bulletin and deep-dive from Newsman.</itunes:summary>
@@ -20,6 +20,17 @@
       <title>Newsman Daily Digest</title>
       <link>https://ajax-lab.github.io/digest-feed-343b6a52/</link>
     </image>
+    <item>
+      <title>Daily digest 3 December 2026: The technology and mathematics behind AI</title>
+      <description>News bulletin for 2–3 December, then a deep-dive on the mathematics behind AI, from the perceptron to the transformer.</description>
+      <itunes:title>Daily digest 3 December 2026: The technology and mathematics behind AI</itunes:title>
+      <itunes:summary>News bulletin for 2–3 December, then a deep-dive on the mathematics behind AI, from the perceptron to the transformer.</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 07:20:00 +0000</pubDate>
+      <guid isPermaLink="false">newsman-27023dcf2e7a734e</guid>
+      <enclosure url="https://ajax-lab.github.io/digest-feed-343b6a52/episodes/2026-12-03-daily-digest-3-december-2026-the-technology-and-mathematics-behind-ai.mp3" length="8428844" type="audio/mpeg"/>
+      <itunes:duration>23:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Daily digest 2 December 2026: Great heroes and political leaders</title>
       <description>News bulletin for 1–2 December, then a deep-dive on great leaders from Themistocles to Thatcher, and whether individuals shape history.</description>
