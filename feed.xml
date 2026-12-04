@@ -7,7 +7,7 @@
     <link>https://ajax-lab.github.io/digest-feed-343b6a52/</link>
     <description>A private daily bulletin and deep-dive from Newsman.</description>
     <language>en-gb</language>
-    <lastBuildDate>Thu, 03 Dec 2026 07:20:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:15:00 +0000</lastBuildDate>
     <atom:link href="https://ajax-lab.github.io/digest-feed-343b6a52/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Newsman</itunes:author>
     <itunes:summary>A private daily bulletin and deep-dive from Newsman.</itunes:summary>
@@ -20,6 +20,17 @@
       <title>Newsman Daily Digest</title>
       <link>https://ajax-lab.github.io/digest-feed-343b6a52/</link>
     </image>
+    <item>
+      <title>Daily digest 4 December 2026: The data architecture of CRM and commercial B2B software</title>
+      <description>News bulletin for 3–4 December, then a deep-dive on how CRM and B2B software store, connect and move customer data.</description>
+      <itunes:title>Daily digest 4 December 2026: The data architecture of CRM and commercial B2B software</itunes:title>
+      <itunes:summary>News bulletin for 3–4 December, then a deep-dive on how CRM and B2B software store, connect and move customer data.</itunes:summary>
+      <pubDate>Fri, 04 Dec 2026 07:15:00 +0000</pubDate>
+      <guid isPermaLink="false">newsman-c84d8299b1155263</guid>
+      <enclosure url="https://ajax-lab.github.io/digest-feed-343b6a52/episodes/2026-12-04-daily-digest-4-december-2026-the-data-architecture-of-crm-and-commercial-b2b-sof.mp3" length="9711884" type="audio/mpeg"/>
+      <itunes:duration>26:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Daily digest 3 December 2026: The technology and mathematics behind AI</title>
       <description>News bulletin for 2–3 December, then a deep-dive on the mathematics behind AI, from the perceptron to the transformer.</description>
