@@ -7,7 +7,7 @@
     <link>https://ajax-lab.github.io/digest-feed-343b6a52/</link>
     <description>A private daily bulletin and deep-dive from Newsman.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sat, 05 Dec 2026 07:25:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:30:00 +0000</lastBuildDate>
     <atom:link href="https://ajax-lab.github.io/digest-feed-343b6a52/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Newsman</itunes:author>
     <itunes:summary>A private daily bulletin and deep-dive from Newsman.</itunes:summary>
@@ -20,6 +20,17 @@
       <title>Newsman Daily Digest</title>
       <link>https://ajax-lab.github.io/digest-feed-343b6a52/</link>
     </image>
+    <item>
+      <title>Daily digest 6 December 2026: The Vikings in the East</title>
+      <description>News bulletin for 5–6 December, then a deep-dive on the Rus, the river roads to Constantinople and Baghdad, and the Varangian Guard.</description>
+      <itunes:title>Daily digest 6 December 2026: The Vikings in the East</itunes:title>
+      <itunes:summary>News bulletin for 5–6 December, then a deep-dive on the Rus, the river roads to Constantinople and Baghdad, and the Varangian Guard.</itunes:summary>
+      <pubDate>Sun, 06 Dec 2026 07:30:00 +0000</pubDate>
+      <guid isPermaLink="false">newsman-366d9d9107ae2828</guid>
+      <enclosure url="https://ajax-lab.github.io/digest-feed-343b6a52/episodes/2026-12-06-daily-digest-6-december-2026-the-vikings-in-the-east.mp3" length="7108220" type="audio/mpeg"/>
+      <itunes:duration>19:45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Daily digest 5 December 2026: Sweden's age of greatness, 1611 to 1721</title>
       <description>News bulletin for 4-5 December, then a deep-dive on Sweden's century as a great power, from Gustavus Adolphus to Poltava and the Treaty of Nystad.</description>
@@ -84,17 +95,6 @@
       <guid isPermaLink="false">newsman-851e0754074e64de</guid>
       <enclosure url="https://ajax-lab.github.io/digest-feed-343b6a52/episodes/2026-11-30-daily-digest-30-november-2026-france-from-gaul-to-the-fifth-republic.mp3" length="7121036" type="audio/mpeg"/>
       <itunes:duration>19:47</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Deep-dive: Classical Greece (re-recorded)</title>
-      <description>Classical Greece: farmers, phalanxes and the polis.</description>
-      <itunes:title>Deep-dive: Classical Greece (re-recorded)</itunes:title>
-      <itunes:summary>Classical Greece: farmers, phalanxes and the polis.</itunes:summary>
-      <pubDate>Sun, 29 Nov 2026 11:27:00 +0000</pubDate>
-      <guid isPermaLink="false">newsman-407d745dd0db57a4</guid>
-      <enclosure url="https://ajax-lab.github.io/digest-feed-343b6a52/episodes/2026-11-29-deep-dive-classical-greece-re-recorded.mp3" length="6580892" type="audio/mpeg"/>
-      <itunes:duration>18:17</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
