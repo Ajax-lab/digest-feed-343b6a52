@@ -1,5 +1,14 @@
 [
   {
+    "filename": "2026-12-08-daily-digest-8-december-2026-the-peloponnesian-war.mp3",
+    "title": "Daily digest 8 December 2026: The Peloponnesian War",
+    "description": "News bulletin for 7–8 December, then a deep-dive on the war between Athens and Sparta, 431–404 BC.",
+    "pubDate": "2026-12-08T07:25:00+00:00",
+    "bytes": 8232140,
+    "duration_seconds": 1371.984,
+    "guid": "newsman-e3952e74c61eb968"
+  },
+  {
     "filename": "2026-12-07-daily-digest-7-december-2026-the-tudors-how-england-was-remade-1485-to-1603.mp3",
     "title": "Daily digest 7 December 2026: The Tudors: how England was remade, 1485 to 1603",
     "description": "News bulletin for 6–7 December, then a deep-dive on the Tudor dynasty from Bosworth to the death of Elizabeth I.",
@@ -52,14 +61,5 @@
     "bytes": 6920732,
     "duration_seconds": 1153.416,
     "guid": "newsman-52abad499584440a"
-  },
-  {
-    "filename": "2026-12-01-daily-digest-1-december-2026-the-history-of-military-strategy.mp3",
-    "title": "Daily digest 1 December 2026: The history of military strategy",
-    "description": "Bulletin for 30 Nov–1 Dec, then a deep-dive on military strategy from Sun Tzu to the drone age.",
-    "pubDate": "2026-12-01T07:20:00+00:00",
-    "bytes": 9020108,
-    "duration_seconds": 1503.312,
-    "guid": "newsman-13e11596a838546d"
   }
 ]
