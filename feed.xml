@@ -7,7 +7,7 @@
     <link>https://ajax-lab.github.io/digest-feed-343b6a52/</link>
     <description>A private daily bulletin and deep-dive from Newsman.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 07:25:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 07:30:00 +0000</lastBuildDate>
     <atom:link href="https://ajax-lab.github.io/digest-feed-343b6a52/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Newsman</itunes:author>
     <itunes:summary>A private daily bulletin and deep-dive from Newsman.</itunes:summary>
@@ -20,6 +20,17 @@
       <title>Newsman Daily Digest</title>
       <link>https://ajax-lab.github.io/digest-feed-343b6a52/</link>
     </image>
+    <item>
+      <title>Daily digest 9 December 2026: Louis XIV and the Grand Siècle</title>
+      <description>News bulletin for 8–9 December, then a deep-dive on how Louis XIV built and strained the French state, 1643–1715.</description>
+      <itunes:title>Daily digest 9 December 2026: Louis XIV and the Grand Siècle</itunes:title>
+      <itunes:summary>News bulletin for 8–9 December, then a deep-dive on how Louis XIV built and strained the French state, 1643–1715.</itunes:summary>
+      <pubDate>Wed, 09 Dec 2026 07:30:00 +0000</pubDate>
+      <guid isPermaLink="false">newsman-e9c3529c6b19b034</guid>
+      <enclosure url="https://ajax-lab.github.io/digest-feed-343b6a52/episodes/2026-12-09-daily-digest-9-december-2026-louis-xiv-and-the-grand-si-cle.mp3" length="7514876" type="audio/mpeg"/>
+      <itunes:duration>20:52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Daily digest 8 December 2026: The Peloponnesian War</title>
       <description>News bulletin for 7–8 December, then a deep-dive on the war between Athens and Sparta, 431–404 BC.</description>
@@ -84,17 +95,6 @@
       <guid isPermaLink="false">newsman-27023dcf2e7a734e</guid>
       <enclosure url="https://ajax-lab.github.io/digest-feed-343b6a52/episodes/2026-12-03-daily-digest-3-december-2026-the-technology-and-mathematics-behind-ai.mp3" length="8428844" type="audio/mpeg"/>
       <itunes:duration>23:25</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Daily digest 2 December 2026: Great heroes and political leaders</title>
-      <description>News bulletin for 1–2 December, then a deep-dive on great leaders from Themistocles to Thatcher, and whether individuals shape history.</description>
-      <itunes:title>Daily digest 2 December 2026: Great heroes and political leaders</itunes:title>
-      <itunes:summary>News bulletin for 1–2 December, then a deep-dive on great leaders from Themistocles to Thatcher, and whether individuals shape history.</itunes:summary>
-      <pubDate>Wed, 02 Dec 2026 07:25:00 +0000</pubDate>
-      <guid isPermaLink="false">newsman-52abad499584440a</guid>
-      <enclosure url="https://ajax-lab.github.io/digest-feed-343b6a52/episodes/2026-12-02-daily-digest-2-december-2026-great-heroes-and-political-leaders.mp3" length="6920732" type="audio/mpeg"/>
-      <itunes:duration>19:13</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
