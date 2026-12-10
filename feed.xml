@@ -7,7 +7,7 @@
     <link>https://ajax-lab.github.io/digest-feed-343b6a52/</link>
     <description>A private daily bulletin and deep-dive from Newsman.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 09 Dec 2026 07:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:30:00 +0000</lastBuildDate>
     <atom:link href="https://ajax-lab.github.io/digest-feed-343b6a52/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Newsman</itunes:author>
     <itunes:summary>A private daily bulletin and deep-dive from Newsman.</itunes:summary>
@@ -20,6 +20,17 @@
       <title>Newsman Daily Digest</title>
       <link>https://ajax-lab.github.io/digest-feed-343b6a52/</link>
     </image>
+    <item>
+      <title>Daily digest 10 December 2026: Hannibal, Fabius and Scipio</title>
+      <description>News bulletin for 9–10 December, then a deep-dive on strategy in the Second Punic War, 218 to 201 BC.</description>
+      <itunes:title>Daily digest 10 December 2026: Hannibal, Fabius and Scipio</itunes:title>
+      <itunes:summary>News bulletin for 9–10 December, then a deep-dive on strategy in the Second Punic War, 218 to 201 BC.</itunes:summary>
+      <pubDate>Thu, 10 Dec 2026 07:30:00 +0000</pubDate>
+      <guid isPermaLink="false">newsman-3606a98d0507080b</guid>
+      <enclosure url="https://ajax-lab.github.io/digest-feed-343b6a52/episodes/2026-12-10-daily-digest-10-december-2026-hannibal-fabius-and-scipio.mp3" length="8126876" type="audio/mpeg"/>
+      <itunes:duration>22:34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Daily digest 9 December 2026: Louis XIV and the Grand Siècle</title>
       <description>News bulletin for 8–9 December, then a deep-dive on how Louis XIV built and strained the French state, 1643–1715.</description>
@@ -84,17 +95,6 @@
       <guid isPermaLink="false">newsman-c84d8299b1155263</guid>
       <enclosure url="https://ajax-lab.github.io/digest-feed-343b6a52/episodes/2026-12-04-daily-digest-4-december-2026-the-data-architecture-of-crm-and-commercial-b2b-sof.mp3" length="9711884" type="audio/mpeg"/>
       <itunes:duration>26:59</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Daily digest 3 December 2026: The technology and mathematics behind AI</title>
-      <description>News bulletin for 2–3 December, then a deep-dive on the mathematics behind AI, from the perceptron to the transformer.</description>
-      <itunes:title>Daily digest 3 December 2026: The technology and mathematics behind AI</itunes:title>
-      <itunes:summary>News bulletin for 2–3 December, then a deep-dive on the mathematics behind AI, from the perceptron to the transformer.</itunes:summary>
-      <pubDate>Thu, 03 Dec 2026 07:20:00 +0000</pubDate>
-      <guid isPermaLink="false">newsman-27023dcf2e7a734e</guid>
-      <enclosure url="https://ajax-lab.github.io/digest-feed-343b6a52/episodes/2026-12-03-daily-digest-3-december-2026-the-technology-and-mathematics-behind-ai.mp3" length="8428844" type="audio/mpeg"/>
-      <itunes:duration>23:25</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
