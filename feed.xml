@@ -7,7 +7,7 @@
     <link>https://ajax-lab.github.io/digest-feed-343b6a52/</link>
     <description>A private daily bulletin and deep-dive from Newsman.</description>
     <language>en-gb</language>
-    <lastBuildDate>Thu, 10 Dec 2026 07:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 07:35:00 +0000</lastBuildDate>
     <atom:link href="https://ajax-lab.github.io/digest-feed-343b6a52/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Newsman</itunes:author>
     <itunes:summary>A private daily bulletin and deep-dive from Newsman.</itunes:summary>
@@ -20,6 +20,17 @@
       <title>Newsman Daily Digest</title>
       <link>https://ajax-lab.github.io/digest-feed-343b6a52/</link>
     </image>
+    <item>
+      <title>Daily digest 11 December 2026: The Duke of Wellington</title>
+      <description>News bulletin for 10–11 December, then a deep-dive on Wellington as soldier and statesman, 1769 to 1852.</description>
+      <itunes:title>Daily digest 11 December 2026: The Duke of Wellington</itunes:title>
+      <itunes:summary>News bulletin for 10–11 December, then a deep-dive on Wellington as soldier and statesman, 1769 to 1852.</itunes:summary>
+      <pubDate>Fri, 11 Dec 2026 07:35:00 +0000</pubDate>
+      <guid isPermaLink="false">newsman-8f5034472d31a2d9</guid>
+      <enclosure url="https://ajax-lab.github.io/digest-feed-343b6a52/episodes/2026-12-11-daily-digest-11-december-2026-the-duke-of-wellington.mp3" length="7858460" type="audio/mpeg"/>
+      <itunes:duration>21:50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Daily digest 10 December 2026: Hannibal, Fabius and Scipio</title>
       <description>News bulletin for 9–10 December, then a deep-dive on strategy in the Second Punic War, 218 to 201 BC.</description>
@@ -84,17 +95,6 @@
       <guid isPermaLink="false">newsman-7d412eae26d7356a</guid>
       <enclosure url="https://ajax-lab.github.io/digest-feed-343b6a52/episodes/2026-12-05-daily-digest-5-december-2026-sweden-s-age-of-greatness-1611-to-1721.mp3" length="7423436" type="audio/mpeg"/>
       <itunes:duration>20:37</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Daily digest 4 December 2026: The data architecture of CRM and commercial B2B software</title>
-      <description>News bulletin for 3–4 December, then a deep-dive on how CRM and B2B software store, connect and move customer data.</description>
-      <itunes:title>Daily digest 4 December 2026: The data architecture of CRM and commercial B2B software</itunes:title>
-      <itunes:summary>News bulletin for 3–4 December, then a deep-dive on how CRM and B2B software store, connect and move customer data.</itunes:summary>
-      <pubDate>Fri, 04 Dec 2026 07:15:00 +0000</pubDate>
-      <guid isPermaLink="false">newsman-c84d8299b1155263</guid>
-      <enclosure url="https://ajax-lab.github.io/digest-feed-343b6a52/episodes/2026-12-04-daily-digest-4-december-2026-the-data-architecture-of-crm-and-commercial-b2b-sof.mp3" length="9711884" type="audio/mpeg"/>
-      <itunes:duration>26:59</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

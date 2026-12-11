@@ -1,5 +1,14 @@
 [
   {
+    "filename": "2026-12-11-daily-digest-11-december-2026-the-duke-of-wellington.mp3",
+    "title": "Daily digest 11 December 2026: The Duke of Wellington",
+    "description": "News bulletin for 10–11 December, then a deep-dive on Wellington as soldier and statesman, 1769 to 1852.",
+    "pubDate": "2026-12-11T07:35:00+00:00",
+    "bytes": 7858460,
+    "duration_seconds": 1309.704,
+    "guid": "newsman-8f5034472d31a2d9"
+  },
+  {
     "filename": "2026-12-10-daily-digest-10-december-2026-hannibal-fabius-and-scipio.mp3",
     "title": "Daily digest 10 December 2026: Hannibal, Fabius and Scipio",
     "description": "News bulletin for 9–10 December, then a deep-dive on strategy in the Second Punic War, 218 to 201 BC.",
@@ -52,14 +61,5 @@
     "bytes": 7423436,
     "duration_seconds": 1237.2,
     "guid": "newsman-7d412eae26d7356a"
-  },
-  {
-    "filename": "2026-12-04-daily-digest-4-december-2026-the-data-architecture-of-crm-and-commercial-b2b-sof.mp3",
-    "title": "Daily digest 4 December 2026: The data architecture of CRM and commercial B2B software",
-    "description": "News bulletin for 3–4 December, then a deep-dive on how CRM and B2B software store, connect and move customer data.",
-    "pubDate": "2026-12-04T07:15:00+00:00",
-    "bytes": 9711884,
-    "duration_seconds": 1618.608,
-    "guid": "newsman-c84d8299b1155263"
   }
 ]
