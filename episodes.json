@@ -1,5 +1,14 @@
 [
   {
+    "filename": "2026-12-12-daily-digest-12-december-2026-reinforcement-learning.mp3",
+    "title": "Daily digest 12 December 2026: Reinforcement learning",
+    "description": "News bulletin, then a deep-dive on reinforcement learning, from Bellman and temporal difference learning to AlphaGo and reasoning models.",
+    "pubDate": "2026-12-12T07:45:00+00:00",
+    "bytes": 8068268,
+    "duration_seconds": 1344.672,
+    "guid": "newsman-23886f0062d12241"
+  },
+  {
     "filename": "2026-12-11-daily-digest-11-december-2026-the-duke-of-wellington.mp3",
     "title": "Daily digest 11 December 2026: The Duke of Wellington",
     "description": "News bulletin for 10–11 December, then a deep-dive on Wellington as soldier and statesman, 1769 to 1852.",
@@ -52,14 +61,5 @@
     "bytes": 7108220,
     "duration_seconds": 1184.664,
     "guid": "newsman-366d9d9107ae2828"
-  },
-  {
-    "filename": "2026-12-05-daily-digest-5-december-2026-sweden-s-age-of-greatness-1611-to-1721.mp3",
-    "title": "Daily digest 5 December 2026: Sweden's age of greatness, 1611 to 1721",
-    "description": "News bulletin for 4-5 December, then a deep-dive on Sweden's century as a great power, from Gustavus Adolphus to Poltava and the Treaty of Nystad.",
-    "pubDate": "2026-12-05T07:25:00+00:00",
-    "bytes": 7423436,
-    "duration_seconds": 1237.2,
-    "guid": "newsman-7d412eae26d7356a"
   }
 ]
