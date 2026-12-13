@@ -1,5 +1,14 @@
 [
   {
+    "filename": "2026-12-13-daily-digest-13-december-2026-who-is-the-customer-identity-resolution-and-the-ma.mp3",
+    "title": "Daily digest 13 December 2026: Who is the customer? Identity resolution and the master record in B2B software",
+    "description": "News bulletin for 12–13 December, then a deep-dive on record linkage, entity resolution and master data in B2B software.",
+    "pubDate": "2026-12-13T07:21:00+00:00",
+    "bytes": 6873212,
+    "duration_seconds": 1145.496,
+    "guid": "newsman-1967e94d68517956"
+  },
+  {
     "filename": "2026-12-12-daily-digest-12-december-2026-reinforcement-learning.mp3",
     "title": "Daily digest 12 December 2026: Reinforcement learning",
     "description": "News bulletin, then a deep-dive on reinforcement learning, from Bellman and temporal difference learning to AlphaGo and reasoning models.",
@@ -52,14 +61,5 @@
     "bytes": 7549004,
     "duration_seconds": 1258.128,
     "guid": "newsman-86607e415d343e31"
-  },
-  {
-    "filename": "2026-12-06-daily-digest-6-december-2026-the-vikings-in-the-east.mp3",
-    "title": "Daily digest 6 December 2026: The Vikings in the East",
-    "description": "News bulletin for 5–6 December, then a deep-dive on the Rus, the river roads to Constantinople and Baghdad, and the Varangian Guard.",
-    "pubDate": "2026-12-06T07:30:00+00:00",
-    "bytes": 7108220,
-    "duration_seconds": 1184.664,
-    "guid": "newsman-366d9d9107ae2828"
   }
 ]
