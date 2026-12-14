@@ -7,7 +7,7 @@
     <link>https://ajax-lab.github.io/digest-feed-343b6a52/</link>
     <description>A private daily bulletin and deep-dive from Newsman.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 13 Dec 2026 07:21:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 07:34:00 +0000</lastBuildDate>
     <atom:link href="https://ajax-lab.github.io/digest-feed-343b6a52/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Newsman</itunes:author>
     <itunes:summary>A private daily bulletin and deep-dive from Newsman.</itunes:summary>
@@ -20,6 +20,17 @@
       <title>Newsman Daily Digest</title>
       <link>https://ajax-lab.github.io/digest-feed-343b6a52/</link>
     </image>
+    <item>
+      <title>Daily digest 14 December 2026: Gustav Vasa and the making of Sweden: from the Kalmar Union to the Vasa kings, 1397 to 1611</title>
+      <description>News bulletin for 13–14 December, then a deep-dive on Sweden from the Kalmar Union and Stockholm Bloodbath to Gustav Vasa and his sons, 1397–1611.</description>
+      <itunes:title>Daily digest 14 December 2026: Gustav Vasa and the making of Sweden: from the Kalmar Union to the Vasa kings, 1397 to 1611</itunes:title>
+      <itunes:summary>News bulletin for 13–14 December, then a deep-dive on Sweden from the Kalmar Union and Stockholm Bloodbath to Gustav Vasa and his sons, 1397–1611.</itunes:summary>
+      <pubDate>Mon, 14 Dec 2026 07:34:00 +0000</pubDate>
+      <guid isPermaLink="false">newsman-02e9d08d67cdc0e2</guid>
+      <enclosure url="https://ajax-lab.github.io/digest-feed-343b6a52/episodes/2026-12-14-daily-digest-14-december-2026-gustav-vasa-and-the-making-of-sweden-from-the-kalm.mp3" length="11170316" type="audio/mpeg"/>
+      <itunes:duration>31:02</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Daily digest 13 December 2026: Who is the customer? Identity resolution and the master record in B2B software</title>
       <description>News bulletin for 12–13 December, then a deep-dive on record linkage, entity resolution and master data in B2B software.</description>
@@ -84,17 +95,6 @@
       <guid isPermaLink="false">newsman-e3952e74c61eb968</guid>
       <enclosure url="https://ajax-lab.github.io/digest-feed-343b6a52/episodes/2026-12-08-daily-digest-8-december-2026-the-peloponnesian-war.mp3" length="8232140" type="audio/mpeg"/>
       <itunes:duration>22:52</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Daily digest 7 December 2026: The Tudors: how England was remade, 1485 to 1603</title>
-      <description>News bulletin for 6–7 December, then a deep-dive on the Tudor dynasty from Bosworth to the death of Elizabeth I.</description>
-      <itunes:title>Daily digest 7 December 2026: The Tudors: how England was remade, 1485 to 1603</itunes:title>
-      <itunes:summary>News bulletin for 6–7 December, then a deep-dive on the Tudor dynasty from Bosworth to the death of Elizabeth I.</itunes:summary>
-      <pubDate>Mon, 07 Dec 2026 07:25:00 +0000</pubDate>
-      <guid isPermaLink="false">newsman-86607e415d343e31</guid>
-      <enclosure url="https://ajax-lab.github.io/digest-feed-343b6a52/episodes/2026-12-07-daily-digest-7-december-2026-the-tudors-how-england-was-remade-1485-to-1603.mp3" length="7549004" type="audio/mpeg"/>
-      <itunes:duration>20:58</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
