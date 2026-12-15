@@ -7,7 +7,7 @@
     <link>https://ajax-lab.github.io/digest-feed-343b6a52/</link>
     <description>A private daily bulletin and deep-dive from Newsman.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 14 Dec 2026 07:34:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:27:00 +0000</lastBuildDate>
     <atom:link href="https://ajax-lab.github.io/digest-feed-343b6a52/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Newsman</itunes:author>
     <itunes:summary>A private daily bulletin and deep-dive from Newsman.</itunes:summary>
@@ -20,6 +20,17 @@
       <title>Newsman Daily Digest</title>
       <link>https://ajax-lab.github.io/digest-feed-343b6a52/</link>
     </image>
+    <item>
+      <title>Daily digest 15 December 2026: The Vikings in the West: from Lindisfarne to Cnut's North Sea empire, 793 to 1035</title>
+      <description>News bulletin for 14–15 December 2026, then a deep-dive on the Vikings in Britain, Ireland and Francia from the Lindisfarne raid to Cnut's North Sea empire.</description>
+      <itunes:title>Daily digest 15 December 2026: The Vikings in the West: from Lindisfarne to Cnut's North Sea empire, 793 to 1035</itunes:title>
+      <itunes:summary>News bulletin for 14–15 December 2026, then a deep-dive on the Vikings in Britain, Ireland and Francia from the Lindisfarne raid to Cnut's North Sea empire.</itunes:summary>
+      <pubDate>Tue, 15 Dec 2026 07:27:00 +0000</pubDate>
+      <guid isPermaLink="false">newsman-ad59bd1b9dbb2eee</guid>
+      <enclosure url="https://ajax-lab.github.io/digest-feed-343b6a52/episodes/2026-12-15-daily-digest-15-december-2026-the-vikings-in-the-west-from-lindisfarne-to-cnut-s.mp3" length="12134396" type="audio/mpeg"/>
+      <itunes:duration>33:42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Daily digest 14 December 2026: Gustav Vasa and the making of Sweden: from the Kalmar Union to the Vasa kings, 1397 to 1611</title>
       <description>News bulletin for 13–14 December, then a deep-dive on Sweden from the Kalmar Union and Stockholm Bloodbath to Gustav Vasa and his sons, 1397–1611.</description>
@@ -84,17 +95,6 @@
       <guid isPermaLink="false">newsman-e9c3529c6b19b034</guid>
       <enclosure url="https://ajax-lab.github.io/digest-feed-343b6a52/episodes/2026-12-09-daily-digest-9-december-2026-louis-xiv-and-the-grand-si-cle.mp3" length="7514876" type="audio/mpeg"/>
       <itunes:duration>20:52</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Daily digest 8 December 2026: The Peloponnesian War</title>
-      <description>News bulletin for 7–8 December, then a deep-dive on the war between Athens and Sparta, 431–404 BC.</description>
-      <itunes:title>Daily digest 8 December 2026: The Peloponnesian War</itunes:title>
-      <itunes:summary>News bulletin for 7–8 December, then a deep-dive on the war between Athens and Sparta, 431–404 BC.</itunes:summary>
-      <pubDate>Tue, 08 Dec 2026 07:25:00 +0000</pubDate>
-      <guid isPermaLink="false">newsman-e3952e74c61eb968</guid>
-      <enclosure url="https://ajax-lab.github.io/digest-feed-343b6a52/episodes/2026-12-08-daily-digest-8-december-2026-the-peloponnesian-war.mp3" length="8232140" type="audio/mpeg"/>
-      <itunes:duration>22:52</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

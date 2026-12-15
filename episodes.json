@@ -1,5 +1,14 @@
 [
   {
+    "filename": "2026-12-15-daily-digest-15-december-2026-the-vikings-in-the-west-from-lindisfarne-to-cnut-s.mp3",
+    "title": "Daily digest 15 December 2026: The Vikings in the West: from Lindisfarne to Cnut's North Sea empire, 793 to 1035",
+    "description": "News bulletin for 14–15 December 2026, then a deep-dive on the Vikings in Britain, Ireland and Francia from the Lindisfarne raid to Cnut's North Sea empire.",
+    "pubDate": "2026-12-15T07:27:00+00:00",
+    "bytes": 12134396,
+    "duration_seconds": 2022.36,
+    "guid": "newsman-ad59bd1b9dbb2eee"
+  },
+  {
     "filename": "2026-12-14-daily-digest-14-december-2026-gustav-vasa-and-the-making-of-sweden-from-the-kalm.mp3",
     "title": "Daily digest 14 December 2026: Gustav Vasa and the making of Sweden: from the Kalmar Union to the Vasa kings, 1397 to 1611",
     "description": "News bulletin for 13–14 December, then a deep-dive on Sweden from the Kalmar Union and Stockholm Bloodbath to Gustav Vasa and his sons, 1397–1611.",
@@ -52,14 +61,5 @@
     "bytes": 7514876,
     "duration_seconds": 1252.44,
     "guid": "newsman-e9c3529c6b19b034"
-  },
-  {
-    "filename": "2026-12-08-daily-digest-8-december-2026-the-peloponnesian-war.mp3",
-    "title": "Daily digest 8 December 2026: The Peloponnesian War",
-    "description": "News bulletin for 7–8 December, then a deep-dive on the war between Athens and Sparta, 431–404 BC.",
-    "pubDate": "2026-12-08T07:25:00+00:00",
-    "bytes": 8232140,
-    "duration_seconds": 1371.984,
-    "guid": "newsman-e3952e74c61eb968"
   }
 ]
