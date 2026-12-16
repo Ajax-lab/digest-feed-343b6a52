@@ -7,7 +7,7 @@
     <link>https://ajax-lab.github.io/digest-feed-343b6a52/</link>
     <description>A private daily bulletin and deep-dive from Newsman.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 07:27:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:20:00 +0000</lastBuildDate>
     <atom:link href="https://ajax-lab.github.io/digest-feed-343b6a52/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Newsman</itunes:author>
     <itunes:summary>A private daily bulletin and deep-dive from Newsman.</itunes:summary>
@@ -20,6 +20,17 @@
       <title>Newsman Daily Digest</title>
       <link>https://ajax-lab.github.io/digest-feed-343b6a52/</link>
     </image>
+    <item>
+      <title>Daily digest 16 December 2026: The Stuarts: union, civil war and revolution, 1603 to 1707</title>
+      <description>News bulletin for 15 and 16 December, then a deep-dive on Stuart England from the union of the crowns to the Act of Union.</description>
+      <itunes:title>Daily digest 16 December 2026: The Stuarts: union, civil war and revolution, 1603 to 1707</itunes:title>
+      <itunes:summary>News bulletin for 15 and 16 December, then a deep-dive on Stuart England from the union of the crowns to the Act of Union.</itunes:summary>
+      <pubDate>Wed, 16 Dec 2026 07:20:00 +0000</pubDate>
+      <guid isPermaLink="false">newsman-a871474d23c67f15</guid>
+      <enclosure url="https://ajax-lab.github.io/digest-feed-343b6a52/episodes/2026-12-16-daily-digest-16-december-2026-the-stuarts-union-civil-war-and-revolution-1603-to.mp3" length="12616940" type="audio/mpeg"/>
+      <itunes:duration>35:03</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Daily digest 15 December 2026: The Vikings in the West: from Lindisfarne to Cnut's North Sea empire, 793 to 1035</title>
       <description>News bulletin for 14–15 December 2026, then a deep-dive on the Vikings in Britain, Ireland and Francia from the Lindisfarne raid to Cnut's North Sea empire.</description>
@@ -84,17 +95,6 @@
       <guid isPermaLink="false">newsman-3606a98d0507080b</guid>
       <enclosure url="https://ajax-lab.github.io/digest-feed-343b6a52/episodes/2026-12-10-daily-digest-10-december-2026-hannibal-fabius-and-scipio.mp3" length="8126876" type="audio/mpeg"/>
       <itunes:duration>22:34</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Daily digest 9 December 2026: Louis XIV and the Grand Siècle</title>
-      <description>News bulletin for 8–9 December, then a deep-dive on how Louis XIV built and strained the French state, 1643–1715.</description>
-      <itunes:title>Daily digest 9 December 2026: Louis XIV and the Grand Siècle</itunes:title>
-      <itunes:summary>News bulletin for 8–9 December, then a deep-dive on how Louis XIV built and strained the French state, 1643–1715.</itunes:summary>
-      <pubDate>Wed, 09 Dec 2026 07:30:00 +0000</pubDate>
-      <guid isPermaLink="false">newsman-e9c3529c6b19b034</guid>
-      <enclosure url="https://ajax-lab.github.io/digest-feed-343b6a52/episodes/2026-12-09-daily-digest-9-december-2026-louis-xiv-and-the-grand-si-cle.mp3" length="7514876" type="audio/mpeg"/>
-      <itunes:duration>20:52</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
