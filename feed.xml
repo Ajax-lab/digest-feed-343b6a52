@@ -7,7 +7,7 @@
     <link>https://ajax-lab.github.io/digest-feed-343b6a52/</link>
     <description>A private daily bulletin and deep-dive from Newsman.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 16 Dec 2026 07:20:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:35:00 +0000</lastBuildDate>
     <atom:link href="https://ajax-lab.github.io/digest-feed-343b6a52/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Newsman</itunes:author>
     <itunes:summary>A private daily bulletin and deep-dive from Newsman.</itunes:summary>
@@ -20,6 +20,17 @@
       <title>Newsman Daily Digest</title>
       <link>https://ajax-lab.github.io/digest-feed-343b6a52/</link>
     </image>
+    <item>
+      <title>Daily digest 17 December 2026: The Persian Wars, 499 to 479 BC</title>
+      <description>News bulletin for 16-17 December 2026, then a deep-dive on the Persian Wars from the Ionian Revolt to Plataea and Mycale.</description>
+      <itunes:title>Daily digest 17 December 2026: The Persian Wars, 499 to 479 BC</itunes:title>
+      <itunes:summary>News bulletin for 16-17 December 2026, then a deep-dive on the Persian Wars from the Ionian Revolt to Plataea and Mycale.</itunes:summary>
+      <pubDate>Thu, 17 Dec 2026 07:35:00 +0000</pubDate>
+      <guid isPermaLink="false">newsman-7cc6978888afc61d</guid>
+      <enclosure url="https://ajax-lab.github.io/digest-feed-343b6a52/episodes/2026-12-17-daily-digest-17-december-2026-the-persian-wars-499-to-479-bc.mp3" length="12898172" type="audio/mpeg"/>
+      <itunes:duration>35:50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Daily digest 16 December 2026: The Stuarts: union, civil war and revolution, 1603 to 1707</title>
       <description>News bulletin for 15 and 16 December, then a deep-dive on Stuart England from the union of the crowns to the Act of Union.</description>
@@ -84,17 +95,6 @@
       <guid isPermaLink="false">newsman-8f5034472d31a2d9</guid>
       <enclosure url="https://ajax-lab.github.io/digest-feed-343b6a52/episodes/2026-12-11-daily-digest-11-december-2026-the-duke-of-wellington.mp3" length="7858460" type="audio/mpeg"/>
       <itunes:duration>21:50</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Daily digest 10 December 2026: Hannibal, Fabius and Scipio</title>
-      <description>News bulletin for 9–10 December, then a deep-dive on strategy in the Second Punic War, 218 to 201 BC.</description>
-      <itunes:title>Daily digest 10 December 2026: Hannibal, Fabius and Scipio</itunes:title>
-      <itunes:summary>News bulletin for 9–10 December, then a deep-dive on strategy in the Second Punic War, 218 to 201 BC.</itunes:summary>
-      <pubDate>Thu, 10 Dec 2026 07:30:00 +0000</pubDate>
-      <guid isPermaLink="false">newsman-3606a98d0507080b</guid>
-      <enclosure url="https://ajax-lab.github.io/digest-feed-343b6a52/episodes/2026-12-10-daily-digest-10-december-2026-hannibal-fabius-and-scipio.mp3" length="8126876" type="audio/mpeg"/>
-      <itunes:duration>22:34</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
