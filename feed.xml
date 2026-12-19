@@ -7,7 +7,7 @@
     <link>https://ajax-lab.github.io/digest-feed-343b6a52/</link>
     <description>A private daily bulletin and deep-dive from Newsman.</description>
     <language>en-gb</language>
-    <lastBuildDate>Fri, 18 Dec 2026 07:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 07:30:00 +0000</lastBuildDate>
     <atom:link href="https://ajax-lab.github.io/digest-feed-343b6a52/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Newsman</itunes:author>
     <itunes:summary>A private daily bulletin and deep-dive from Newsman.</itunes:summary>
@@ -20,6 +20,17 @@
       <title>Newsman Daily Digest</title>
       <link>https://ajax-lab.github.io/digest-feed-343b6a52/</link>
     </image>
+    <item>
+      <title>Daily digest 19 December 2026: From Napoleon to Moltke: Clausewitz, Jomini, and the Birth of Modern Operational Strategy, 1796 to 1871</title>
+      <description>News bulletin for 18–19 December 2026 and deep-dive on the birth of modern operational strategy from Napoleon and Clausewitz to Moltke.</description>
+      <itunes:title>Daily digest 19 December 2026: From Napoleon to Moltke: Clausewitz, Jomini, and the Birth of Modern Operational Strategy, 1796 to 1871</itunes:title>
+      <itunes:summary>News bulletin for 18–19 December 2026 and deep-dive on the birth of modern operational strategy from Napoleon and Clausewitz to Moltke.</itunes:summary>
+      <pubDate>Sat, 19 Dec 2026 07:30:00 +0000</pubDate>
+      <guid isPermaLink="false">newsman-ded3cfff4e55c2c7</guid>
+      <enclosure url="https://ajax-lab.github.io/digest-feed-343b6a52/episodes/2026-12-19-daily-digest-19-december-2026-from-napoleon-to-moltke-clausewitz-jomini-and-the-.mp3" length="17514668" type="audio/mpeg"/>
+      <itunes:duration>34:18</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Daily digest 18 December 2026: The French Revolution, 1789 to 1799</title>
       <description>News bulletin (Congress overrides Epstein veto, ECB/BoE/BoJ rates, Hormuz mines, Lutnick hearing, Sara Duterte, US migration, Bondi report) and deep-dive on the French Revolution, 1789 to 1799.</description>
@@ -84,17 +95,6 @@
       <guid isPermaLink="false">newsman-1967e94d68517956</guid>
       <enclosure url="https://ajax-lab.github.io/digest-feed-343b6a52/episodes/2026-12-13-daily-digest-13-december-2026-who-is-the-customer-identity-resolution-and-the-ma.mp3" length="6873212" type="audio/mpeg"/>
       <itunes:duration>19:05</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Daily digest 12 December 2026: Reinforcement learning</title>
-      <description>News bulletin, then a deep-dive on reinforcement learning, from Bellman and temporal difference learning to AlphaGo and reasoning models.</description>
-      <itunes:title>Daily digest 12 December 2026: Reinforcement learning</itunes:title>
-      <itunes:summary>News bulletin, then a deep-dive on reinforcement learning, from Bellman and temporal difference learning to AlphaGo and reasoning models.</itunes:summary>
-      <pubDate>Sat, 12 Dec 2026 07:45:00 +0000</pubDate>
-      <guid isPermaLink="false">newsman-23886f0062d12241</guid>
-      <enclosure url="https://ajax-lab.github.io/digest-feed-343b6a52/episodes/2026-12-12-daily-digest-12-december-2026-reinforcement-learning.mp3" length="8068268" type="audio/mpeg"/>
-      <itunes:duration>22:25</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

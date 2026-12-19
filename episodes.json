@@ -1,5 +1,14 @@
 [
   {
+    "filename": "2026-12-19-daily-digest-19-december-2026-from-napoleon-to-moltke-clausewitz-jomini-and-the-.mp3",
+    "title": "Daily digest 19 December 2026: From Napoleon to Moltke: Clausewitz, Jomini, and the Birth of Modern Operational Strategy, 1796 to 1871",
+    "description": "News bulletin for 18–19 December 2026 and deep-dive on the birth of modern operational strategy from Napoleon and Clausewitz to Moltke.",
+    "pubDate": "2026-12-19T07:30:00+00:00",
+    "bytes": 17514668,
+    "duration_seconds": 2058.024,
+    "guid": "newsman-ded3cfff4e55c2c7"
+  },
+  {
     "filename": "2026-12-18-daily-digest-18-december-2026-the-french-revolution-1789-to-1799.mp3",
     "title": "Daily digest 18 December 2026: The French Revolution, 1789 to 1799",
     "description": "News bulletin (Congress overrides Epstein veto, ECB/BoE/BoJ rates, Hormuz mines, Lutnick hearing, Sara Duterte, US migration, Bondi report) and deep-dive on the French Revolution, 1789 to 1799.",
@@ -52,14 +61,5 @@
     "bytes": 6873212,
     "duration_seconds": 1145.496,
     "guid": "newsman-1967e94d68517956"
-  },
-  {
-    "filename": "2026-12-12-daily-digest-12-december-2026-reinforcement-learning.mp3",
-    "title": "Daily digest 12 December 2026: Reinforcement learning",
-    "description": "News bulletin, then a deep-dive on reinforcement learning, from Bellman and temporal difference learning to AlphaGo and reasoning models.",
-    "pubDate": "2026-12-12T07:45:00+00:00",
-    "bytes": 8068268,
-    "duration_seconds": 1344.672,
-    "guid": "newsman-23886f0062d12241"
   }
 ]
